@@ -1,0 +1,782 @@
+*
+    box-sizing: border-box
+
+@font-face
+    font-family: "Montserratv"
+    src: url(../)
+    font-weight: regular
+    font-style: normal
+
+$color-blue: rgba(47,0,255,0.8)
+$color-orange: #ff7b00
+$color-grey: #b8b8b8
+
+span
+    font-family: 'Philosopher'
+    font-size: 64px
+.container
+    max-width: 1140px
+    margin: 0 auto
+    overflow-x: clip
+
+.main-section
+    position: relative
+    min-height: 796px
+    background: #DFDFDF
+    padding-top: 5px
+    overflow: hidden
+    &__logotype
+        width: 105px
+        height: 105px
+    &__nav-container
+        display: flex
+        flex-direction: row
+        justify-content: space-between
+        height: 128px
+        align-items: center
+        margin-bottom: 9px
+    &__content-container
+        display: flex
+        flex-direction: row
+        position: relative
+    &__first-ellipse
+        position: absolute
+        top: 10px
+        right: 0px
+    &__second-ellipse
+        position: absolute
+        right: -114px
+        top: 626px
+
+.nav-menu
+    &__list
+        display: flex
+        flex-direction: row
+    &__item
+        margin-right: 65px
+        font-size: 18px
+        font-family: Roboto
+        &:last-child
+            margin-right: 0px
+        a
+            text-decoration: none
+            color: black
+.left-wrapper__img
+    position: absolute
+    width: 891px
+    height: 719px
+
+.left-wrapper
+    position: relative
+    img
+        position: relative
+        z-index: 2
+        width: 764px
+        height: 616px
+    &__rectangle-blue
+        position: absolute
+        top: 128px
+        left: -60px
+        width: 687px
+        height: 217px
+        border-radius: 100px
+        background: $color-blue
+        transform: rotate(-65.71deg)
+        box-shadow: 0px 4px 4px rgba(0,0,0,0.25)
+    &__rectangle-orange
+        position: absolute
+        top: 128px
+        left: -60px
+        width: 687px
+        height: 217px
+        border-radius: 100px
+        background: $color-orange
+        transform: rotate(-45deg)
+        box-shadow: 0px 4px 4px rgba(0,0,0,0.25)
+    &__rectangle-grey
+        position: absolute
+        top: 160px
+        left: -60px
+        width: 687px
+        height: 217px
+        border-radius: 100px
+        background: $color-grey
+        transform: rotate(-24deg)
+        box-shadow: 0px 4px 4px rgba(0,0,0,0.25)
+.right-wrapper
+    width: 419px
+    position: absolute
+    top: 62px
+    right: 0px
+    z-index: 5
+    &__icons-box
+        margin-bottom: 16px
+        &__title
+            height: 41px
+
+.icons
+    display: flex
+    flex-direction: row
+    padding-left: 35px
+    &__item
+        display: flex
+        justify-content: center
+        align-items: center
+        width: 40px
+        height: 40px
+        border: 1px solid black
+        border-radius: 100px
+        margin-right: 10px
+        i
+            font-size: 21px
+        &:last-child
+            margin-right: 0px
+.title
+    font-size: 64px
+    /* height: 82px */
+    margin-bottom: 5px
+    position: relative
+    font-family: Philosopher
+    &__hr
+        position: absolute
+        bottom: -5px
+        margin: 0px
+        height: 3px
+        width: 180px
+        background: $color-blue
+        border: 0
+.right-wrapper__text
+    width: 299px
+    height: 50px
+    text-align: center
+    font-size: 18px
+    font-family: Roboto
+.buttons
+    display: inline-flex
+    &__main-btn
+        border: none
+        margin-right: 5px
+        width: 277px
+        height: 55px
+        border-radius: 20px
+        background: $color-orange
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+        font-size: 18px
+        font-weight: 700
+        box-shadow: 2px 13px 8px rgba(0,0,0,0.25)
+    &__icon-btn
+        display: inline-flex
+        img
+            margin-right: 6px
+        p
+            display: flex
+            align-items: center
+            font-family: 'Roboto'
+            font-style: normal
+            font-weight: 400
+.ellipse
+    width: 237px
+    height: 225px
+    background: linear-gradient(149deg, rgba(47,0,255,0.31) 21.15%, rgba(255,123,0,0.31) 61.06%, rgba(0,0,0,0.31) 89.42%)
+    border-radius: 50%
+    display: flex
+    align-items: center
+    justify-content: center
+    &__subtract
+        align-items: center
+        justify-content: center
+        width: 149.4px
+        height: 141.83px
+        background: #d9d9d9
+        border-radius: 50%
+        &_white
+            background: #ffffff
+
+    &_big
+        width: 331px
+        height: 314.24px
+        background: linear-gradient(149deg, rgba(47,0,255,0.31) 21.15%, rgba(255,123,0,0.31) 61.06%, rgba(0,0,0,0.31) 89.42%)
+        border-radius: 50%
+    &__subtract_big
+        width: 208.65px
+        height: 198.09px
+        background: #d9d9d9
+        border-radius: 50%
+
+.second-section
+    min-height: 704px
+    background: #FFFFFF
+    position: relative
+    overflow: hidden
+    &__first-ellipse
+        position: absolute
+        left: -113px
+        top: 404px
+        z-index: 1
+    &__second-ellipse
+        position: absolute
+        left: 658px
+        top: 431px
+    &__third-ellipse
+        position: absolute
+        left: 608px
+        top: 43px
+    &__fourth-ellipse
+        position: absolute
+        right: 0px
+        top: 612px
+
+    &__container
+        padding-top: 42px
+    &__title
+        margin-bottom: 32px
+    &__cards-box
+        display: flex
+        flex-direction: row
+        justify-content: center
+        margin-bottom: 19px
+
+.cards-item
+    position: relative
+    width: 367px
+    height: 367px
+    border-radius: 10px
+    background: rgba(184,184,184,0.78)
+    display: flex
+    align-items: flex-end
+    margin-right: 20px
+    z-index: 5
+    &__img
+        width: 288px
+        height: 336.23px
+    &__text
+        text-align: center
+        width: 286px
+        height: 87px
+        font-size: 30px
+        font-family: 'Roboto'
+        transform: rotate(90deg)
+        position: absolute
+        top: 141px
+        left: 138px
+    &:last-child
+        margin-right: 0px
+.cards-item_orange
+    background: $color-orange
+.cards-item_blue
+    background: $color-blue
+.icons-item
+    display: inline-flex
+    align-items: flex-start
+    &__svg
+        margin-right: 5px
+    &__text
+        font-family: 'Philosopher'
+        font-style: italic
+        font-weight: 400
+        font-size: 24px
+
+.second-section
+    &__icons-box
+        position: relative
+        display: flex
+        flex-direction: row
+        align-items: flex-start
+        min-height: 130px
+        justify-content: space-between
+        z-index: 5
+
+.third-section
+    min-height: 700px
+    background: #d9d9d9
+    position: relative
+    z-index: 1
+    overflow: hidden
+    z-index: index -15
+
+    &__container
+        width: 1140px
+        display: flex
+        flex-direction: row
+        justify-content: center
+    .left-wrapper
+        position: relative
+        width: 548px
+        height: 374px
+        top: 125px
+        margin-right: 147px
+        &__title
+            position: absolute
+            height: 152px
+            z-index: 5
+        &__first-ellipse
+            position: absolute
+            right: 79px
+            top: 73px
+            z-index: 2
+        &__second-ellipse
+            position: absolute
+            top: 0px
+            right: 0px
+            z-index: 3
+            .second-ellipse__item
+                width: 236px
+                height: 236px
+        &__third-ellipse
+            position: absolute
+            bottom: 0px
+            left: 150px
+            z-index: 4
+            .third-ellipse__item
+                width: 236px
+                height: 236px
+    .right-wrapper
+        position: relative
+        width: 463px
+        &__title
+            /* height: 152px */
+            position: relative
+            margin-bottom: 40px
+            .title__second-hr
+                position: absolute
+                bottom: 0px
+        &__text
+            text-align: left
+            width: 463px
+            height: 315px
+            font-family: 'Roboto'
+            margin-bottom: 20px
+            font-weight: 400
+/* оболочка футер */
+.five-section
+    min-height: 300px
+    background: #ffffff
+    position: relative
+
+    &__container
+        width: 1140px
+        display: flex
+        flex-direction: row
+    .left-wrapper
+        margin-right: 208px
+        width: 469px
+        height: 340px
+        &__img
+            position: absolute
+            top: -96px
+            width: 469px
+            height: 340px
+            z-index: 999
+
+    .right-wrapper
+        position: relative
+        width: 463px
+        height: 212px
+        top: 0px
+        &__title
+            position: absolute
+            top: 20px
+            width: 463px
+            /* height: 152px */
+            margin-bottom: 20px
+            .title__hr
+                position: absolute
+                bottom: -5px
+        &__icons-box
+            position: absolute
+            left: 0px
+            padding: 0
+            margin: 0
+            right: 0
+            bottom: 0
+
+/* ДЕСКТОПНЫЕ ВЕРСИИ */
+@media (max-width: 1199px)
+    .ellipse
+        width: 194px
+        height: 194px
+        &__subtract
+            width: 120px
+            height: 120px
+    .container
+        width: 960px
+    .left-wrapper
+        img
+            width: 750px
+
+        &__rectangle-blue
+            width: 550px
+            height: 200px
+
+        &__rectangle-orange
+            width: 550px
+            height: 200px
+
+        &__rectangle-grey
+            width: 550px
+            height: 200px
+    .right-wrapper
+        right: 20px
+    .main-section__first-ellipse
+        right: 30px
+    .main-section
+        min-height: 650px
+
+    .cards-item
+
+        width: 300px
+        height: 300px
+    .cards-item__img
+        width: 288px
+        height: 285.23px
+    .cards-item__text
+        text-align: center
+        width: 205px
+        height: 34px
+        font-size: 25px
+    .icons-item
+        &__svg
+            margin-right: 2px
+            width: 90px
+            height: 90px
+    .second-section
+        min-height: 620px
+
+    .third-section .left-wrapper
+        position: relative
+        width: 526px
+        height: 346px
+        top: 130px
+        margin-right: 20px
+
+    .third-section .right-wrapper
+
+        width: 430px
+
+    .third-section .left-wrapper__first-ellipse
+        position: absolute
+        right: 86px
+        top: 71px
+
+    .third-section .left-wrapper__second-ellipse .second-ellipse__item
+        width: 194px
+        height: 194px
+    .third-section .left-wrapper__third-ellipse .third-ellipse__item
+        width: 194px
+        height: 194px
+
+    .third-section .right-wrapper__text
+        text-align: left
+        width: 463px
+        height: 275px
+        font-family: "Roboto"
+        margin-bottom: 10px
+
+    .third-section
+        min-height: 625px
+
+/* ПЛАНШЕТ ГОРИЗОНТАЛЬНАЯ ВЕРСИЯ */
+@media (max-width: 991px)
+    .title
+        font-size: 45px
+    .container
+        width: 720px
+    .left-wrapper img
+        width: 630px
+    .left-wrapper__rectangle-blue
+        width: 490px
+        height: 170px
+    .left-wrapper__rectangle-orange
+        width: 490px
+        height: 170px
+    .left-wrapper__rectangle-grey
+        width: 490px
+        height: 170px
+    .right-wrapper
+        width: 245px
+    .buttons
+        display: flex
+        justify-content: center
+        align-items: center
+    .buttons__main-btn
+        height: 40px
+        font-size: 12px
+    .buttons__icon-btn img
+        margin-right: 6px
+        width: 40px
+    .buttons__icon-btn p
+        font-size: 12px
+    .cards-item
+        width: 230px
+        height: 230px
+    .cards-item__img
+        width: 178px
+        height: 206.23px
+    .cards-item__text
+        text-align: center
+        width: 160px
+        height: 0px
+        top: 115px
+        left: 115px
+        font-size: 20px
+    .second-section__icons-item
+        margin-right: 10px
+    .icons-item__svg
+        width: 55px
+        margin-right: 10px
+    span
+        font-size: 35px
+    .icons-item__text
+        font-size: 20px
+    .second-section
+        min-height: 490px
+
+    .third-section .left-wrapper
+        position: relative
+        width: 526px
+        height: 346px
+        top: 130px
+        margin-right: 20px
+
+    .third-section .right-wrapper
+        width: 320px
+
+    .third-section .left-wrapper__first-ellipse
+        position: absolute
+        right: 86px
+        top: 71px
+
+    .third-section .left-wrapper__second-ellipse
+        position: absolute
+        top: 18px
+        right: 15px
+    .third-section .left-wrapper__third-ellipse
+        position: absolute
+        bottom: 32px
+        left: 49px
+
+    .third-section .right-wrapper__text
+        text-align: left
+        width: 355px
+        height: 250px
+        font-family: "Roboto"
+        font-size: 15px
+
+    .third-section
+        min-height: 520px
+
+    .five-section .left-wrapper__img
+        width: 340px
+    .five-section .right-wrapper__icons-box
+        bottom: 50px
+    .five-section
+        min-height: 210px
+
+/* ПЛАНШЕТ ВЕРТИКАЛЬНАЯ ВЕРСИЯ */
+@media (max-width: 767px)
+    .container
+        width: 540px
+
+    .nav-menu
+        /* display: none */
+        position: fixed
+        top: 0
+        right: -100%
+        height: 100vh
+        width: 50%
+        background: $color-blue
+        z-index: 20
+        transition: 2s all
+        &__list
+            display: flex
+            flex-direction: column
+            justify-content: space-evenly
+            align-items: center
+            height: 100%
+        &__item
+            margin-right: 0px
+            font-size: 18px
+    .hamburger
+        width: 30px
+        position: absolute
+        top: 40px
+        right: 20px
+        height: 1rem
+        z-index: 30
+
+        span
+            height: 2px
+            width: 100%
+            display: block
+            background: black
+            margin-bottom: 2px
+            border-radius: 10px
+            transition: 1s all
+            &:last-child
+                margin-bottom: 0px
+    .hamburger_active
+        position: fixed
+        span
+            margin-bottom: -2px
+            &:nth-child(1)
+                transform: translateY(3px) rotate(-45deg)
+            &:nth-child(2)
+                display: none
+
+            &:nth-child(3)
+                transform: translateY(3px) rotate(45deg)
+    .nav-menu_active
+        display: block
+        /* position: fixed */
+        right: 0px
+
+    .main-section__content-container .left-wrapper__img
+        display: none
+    .main-section__content-container
+        display: block
+        justify-self: center
+    .right-wrapper
+        position: absolute
+        right: 25%
+    .cards-item
+        width: 160px
+        height: 160px
+    .cards-item__img
+        width: 180px
+        height: 142.23px
+    .cards-item__text
+        text-align: center
+        width: 160px
+        height: 0px
+        top: 84px
+        left: 67px
+        font-size: 15px
+    .icons-item__svg
+        width: 25px
+    span
+        font-size: 14px
+    .second-section__icons-box
+        min-height: 70px
+    .icons-item__text
+        font-size: 10px
+    .icons-item
+        align-items: center
+        height: 50px
+    .third-section .left-wrapper
+        display: none
+
+    .third-section .right-wrapper
+        right: 4%
+    .five-section .left-wrapper__img
+        width: 259px
+    .five-section .right-wrapper
+        position: relative
+        width: 300px
+    .five-section .right-wrapper__title
+        font-size: 32px
+    .five-section .right-wrapper__icons-box
+
+        right: -62px
+    .main-section
+        min-height: 600px
+    .second-section
+        min-height: 200px
+    .five-section .left-wrapper
+        margin-right: 208px
+        max-width: 469px
+        min-height: 0px
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+@media (max-width: 575px)
+    .container
+        width: 100%
+    .main-section__content-container .right-wrapper
+        right: 15%
+    .slider-viewport
+        width: 100%
+        overflow: hidden
+
+    .second-section__cards-box
+        display: flex
+        flex-direction: row
+        justify-content: flex-start
+        flex-wrap: nowrap
+        width: 100%
+        margin-bottom: 0
+        transition: transform 0.4s ease
+        will-change: transform
+
+    .second-section__cards-item
+        /* flex: 0 0 100%; */
+        width: 98%
+        min-height: 257px
+        margin-right: 5px
+
+    .cards-item__text
+        text-align: center
+        width: 160px
+        height: 0px
+        top: 124px
+        left: 190px
+        font-size: 30px
+    .cards-item__img
+        width: 217px
+        height: 237.23px
+
+    .slider-viewport
+        width: 100%
+        overflow: hidden
+
+    .second-section__cards-box
+        display: flex
+        flex-direction: row
+        flex-wrap: nowrap
+        justify-content: flex-start
+        transition: transform 0.4s ease
+        will-change: transform
+
+    .slider-controls
+        display: flex
+        justify-content: center
+        align-items: center
+        gap: 25px
+        margin: 20px 0
+
+        button
+            width: 42px
+            height: 42px
+            border: none
+            border-radius: 50%
+            background: rgba(64, 31, 211, 0.35)
+            color: #ffffff
+            font-size: 20px
+            cursor: pointer
+
+            &:hover
+                background: rgba(64, 31, 211, 0.35)
+
+            &:disabled
+                opacity: 0.35
+                cursor: default
+    .icons-item__svg
+        width: 50px
+    .second-section__icons-item
+        margin-right: 70px
+    .icons-slider-dots
+        display: none
+        margin-bottom: 10px
+        gap: 15px
+    .third-section .right-wrapper
+        width: 270px
+    .third-section .right-wrapper__text
+        width: 270px
+        height: 290px
+        font-size: 14px
+    .third-section
+        min-height: 555px
+    .five-section .left-wrapper__img
+        display: none
+    .right-wrapper
+        right: 60%
+    .five-section .right-wrapper__icons-box
+        right: -150px
